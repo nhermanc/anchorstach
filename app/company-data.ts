@@ -2313,7 +2313,7 @@ export const teamMembers = [
 		linkedin: "https://www.linkedin.com/",
 	},
 	{
-		name: "Jin Yin",
+		name: "Roger Mark Ramos Delima",
 		role: "Verified HR Business Partner",
 		image: "/about-us/jinin-2.jpg",
 		email: "jinin@anchorstacktech.com",
